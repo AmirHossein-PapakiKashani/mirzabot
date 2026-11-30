@@ -1,3 +1,18 @@
+# Python environment and generated artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local secrets/config
+.env
+.env.*
+!.env.example
+
 # Composer-managed dependencies — installed by install.sh at install/update time.
 # Never commit these; run `composer install` to recreate them.
 /vendor/
